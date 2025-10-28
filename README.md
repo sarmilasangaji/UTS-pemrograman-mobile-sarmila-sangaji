@@ -1,1 +1,7 @@
-# UTS-pemrograman-mobile-sarmila-sangaji
+NAMA : SARMILA SANGAJI
+NPM : 07352311128
+KELAS : 5IF1
+LINK YOUTUBE: https://youtube.com/live/WUR264OTBss
+
+
+
